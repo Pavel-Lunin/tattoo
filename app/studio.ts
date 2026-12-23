@@ -3,8 +3,8 @@ export const telegram = "https://t.me/BLAGA_TATTOO";
 
 export const contacts = [
   { name: "Telegram", href: telegram },
-  { name: "WhatsApp", href: process.env.WHATSAPP_URL },
-  { name: "MAX", href: process.env.MAX_URL },
+  { name: "WhatsApp", href: "https://wa.me/message/3N2A3Q25MCMUI1" },
+  { name: "MAX", href: "https://max.ru/u/f9LHodD0cOKF39tGByG5Ail7uA92OD0RK9yqnMg5Rw4c3wP8ttilifXjLbU" },
 ];
 
 const address = encodeURIComponent("Благовещенск, Амурская область, улица Горького, 72");

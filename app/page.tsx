@@ -36,7 +36,7 @@ export default function Home() {
           <h1><span className="display">BLAGA<br />TATTOO</span>
             <span className="subtitle">Тату-студия в Благовещенске</span>
           </h1>
-          <a className="cta" href={telegram}>Записаться <span aria-hidden="true">↗</span></a>
+          <a className="cta" href="#contact-methods">Записаться <span aria-hidden="true">↗</span></a>
         </div>
         <a className="down" href="#gallery" aria-label="Перейти к галерее">↓</a>
       </div>
@@ -53,7 +53,7 @@ export default function Home() {
         <div>
           <h2>Услуги</h2>
           <p>Стоимость зависит от размера и сложности рисунка. Обсудите идею с мастером, чтобы узнать цену.</p>
-          <a className="link" href={telegram}>Обсудить стоимость ↗</a>
+          <a className="link" href="#contact-methods">Обсудить стоимость ↗</a>
         </div>
         <div>
           {services.map(([name, text]) => (
@@ -77,15 +77,15 @@ export default function Home() {
           <address>Благовещенск, ул. Горького, 72<br />2-й этаж, кабинет 29</address>
           <div className="maps">{maps.map(map => <a key={map.name} className="link" href={map.href}>{map.name} ↗</a>)}</div>
         </div>
-        <div>
+        <div id="contact-methods">
           <h3>Запись и консультация</h3>
-          <a className="cta contactCta" href={telegram}>Записаться <span aria-hidden="true">↗</span></a>
+          <p>Выберите удобный мессенджер, чтобы написать мастеру.</p>
           {contacts.map(({ name, href }) => href && (
             <a className="messenger" key={name} href={href}>{name} <span aria-hidden="true">↗</span></a>
           ))}
         </div>
       </section>
-      <a className="mobileCta" href={telegram}>Записаться в Telegram <span aria-hidden="true">↗</span></a>
+      <a className="mobileCta" href="#contact-methods">Выбрать мессенджер <span aria-hidden="true">↗</span></a>
     </main>
   );
 }
