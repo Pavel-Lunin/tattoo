@@ -9,8 +9,8 @@ export const contacts = [
 
 const address = encodeURIComponent("Благовещенск, Амурская область, улица Горького, 72");
 export const maps = [
-  { name: "Яндекс Карты", href: process.env.YANDEX_MAPS_URL || `https://yandex.ru/maps/?text=${address}` },
-  { name: "2ГИС", href: process.env.DGIS_URL || `https://2gis.ru/blagoveshensk/search/${address}` },
+  { name: "Яндекс Карты", href: "https://yandex.ru/maps/org/blaga_tattoo/191791120685/?ll=127.559306%2C50.263244&z=17" },
+  { name: "2ГИС", href: "https://2gis.ru/blagoveshensk/inside/7318985049640585/firm/70000001103705246/tab/reviews" },
 ];
 
 export const studio = {
