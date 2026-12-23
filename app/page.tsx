@@ -44,7 +44,7 @@ export default function Home() {
       <section id="gallery" className="wrap">
         <div className="row">
           <h2>Идеи для тату</h2>
-          <a className="link" href={telegram + "?text=" + encodeURIComponent("Здравствуйте! Можно посмотреть портфолио студии?")}>Запросить портфолио ↗</a>
+          <a className="link" href="#contact-methods">Запросить портфолио ↗</a>
         </div>
         <Gallery />
         <p className="note">Фото для вдохновения. Работы студии пришлём в Telegram.</p>
