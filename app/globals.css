@@ -124,6 +124,11 @@ li::before { content: "✳"; color: var(--red); margin-right: 8px; }
   .display { font-size: min(26vw, 140px); }
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   .mobileCta { display: flex; position: fixed; z-index: 5; bottom: 0; left: 0; right: 0; justify-content: space-between; align-items: center; min-height: 58px; padding: 12px 6% calc(12px + env(safe-area-inset-bottom)); background: #bf291a; color: white; font-weight: bold; box-shadow: 0 -2px 12px #0003; }
+  .mobileCtaHidden { opacity: 0; transform: translateY(12px); visibility: hidden; pointer-events: none; }
   .mobileCta:hover { color: white; }
   body:has(dialog[open]) .mobileCta { display: none; }
+}
+@media (max-width: 700px) and (prefers-reduced-motion: no-preference) {
+  .mobileCta { transition: opacity 280ms ease, transform 280ms ease, visibility 0s linear 280ms; }
+  .mobileCta:not(.mobileCtaHidden) { transition-delay: 0s; }
 }

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Gallery from "./Gallery";
+import MobileCta from "./MobileCta";
 import { contacts, maps, studio, telegram } from "./studio";
 
 const services = [
@@ -85,7 +86,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <a className="mobileCta" href="#contact-methods">Написать мастеру <span aria-hidden="true">↗</span></a>
+      <MobileCta />
     </main>
   );
 }
