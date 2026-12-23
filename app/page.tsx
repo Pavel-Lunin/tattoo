@@ -85,7 +85,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <a className="mobileCta" href="#contact-methods">Выбрать мессенджер <span aria-hidden="true">↗</span></a>
+      <a className="mobileCta" href="#contact-methods">Написать мастеру <span aria-hidden="true">↗</span></a>
     </main>
   );
 }
