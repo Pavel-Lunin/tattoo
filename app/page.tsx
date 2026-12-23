@@ -76,7 +76,7 @@ export default function Home() {
         <div>
           <h2>Контакты</h2>
           <address>Благовещенск, ул. Горького, 72<br />2-й этаж, кабинет 29</address>
-          <div className="maps">{maps.map(map => <a key={map.name} className="link" href={map.href}>{map.name} ↗</a>)}</div>
+          <div className="maps">{maps.map(map => <a key={map.name} className="link" href={map.href} target="_blank" rel="noopener noreferrer">{map.name} ↗</a>)}</div>
         </div>
         <div id="contact-methods">
           <h3>Запись и консультация</h3>
